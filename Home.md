@@ -72,7 +72,9 @@ next_token関数ではCで扱う"-123"という値にし、種類を符号あり
 (void | char | short | int | long | float | double) (SYMBOL) ('(') ( *** ) (')') ('{') ( *** ) ('}')
 
 * 変数定義
+
 (void | char | short | int | long | float | double) (SYMBOL) ;
 
 * 変数宣言＆代入（初期化）
+
 (void | char | short | int | long | float | double) (SYMBOL) ('=') (NUMBER) ;
