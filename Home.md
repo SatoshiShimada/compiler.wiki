@@ -60,3 +60,19 @@ next_token関数ではCで扱う"-123"という値にし、種類を符号あり
 変数は構造体に保持
 
 変数を管理するリスト、双方向リスト、名前順
+
+### 書式
+
+* プロトタイプ宣言
+
+(void | char | short | int | long | float | double) (SYMBOL) ('(') ( *** ) (')') ;
+
+* 関数定義
+
+(void | char | short | int | long | float | double) (SYMBOL) ('(') ( *** ) (')') ('{') ( *** ) ('}')
+
+* 変数定義
+(void | char | short | int | long | float | double) (SYMBOL) ;
+
+* 変数宣言＆代入（初期化）
+(void | char | short | int | long | float | double) (SYMBOL) ('=') (NUMBER) ;
